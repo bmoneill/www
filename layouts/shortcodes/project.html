@@ -1,0 +1,14 @@
+{{ $name := .Get "name" }}
+{{ $url := .Get "url" }}
+{{ $icon := .Get "icon" | default "/icons/code.svg" }}
+{{ $source := .Get "source" }}
+<div class="project">
+  <div class="project-icon">
+    <img src="{{ $icon | relURL }}" alt="" width="28" height="28" loading="lazy">
+  </div>
+  <div class="project-body">
+    <h3 class="project-title"><a href="{{ $url }}">{{ $name }}</a></h3>
+    {{ with .Inner }}<p class="project-desc">{{ trim . "\n" | markdownify }}</p>{{ end }}
+    {{ with $source }}<a class="project-source" href="{{ . }}">Source →</a>{{ end }}
+  </div>
+</div>
