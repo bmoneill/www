@@ -1,5 +1,5 @@
 ---
-title: "Library"
+title: "Books"
 description: "Books of interest."
 draft: false
 ---
