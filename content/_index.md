@@ -99,6 +99,10 @@ A tool for checking for broken links in websites.
 An unofficial program that converts alert feeds and schedules for public
 transit in Greater Boston to RSS/HTML.
 {{< /project >}}
+{{< project name="swfactory" url="https://github.com/bmoneill/swfactory" icon="/icons/tool.svg" >}}
+A self-improving, Git-based software factory that tailors itself to your
+project.
+{{< /project >}}
 {{< project name="teal" url="https://github.com/bmoneill/teal" icon="/icons/tool.svg" >}}
 A static site generator in POSIX sh.
 {{< /project >}}
