@@ -1,7 +1,8 @@
 ---
 title: "Overachiever: A Web Application for Tracking Xbox and Steam Achievements"
 description: "A writeup on overachiever, a web application for tracking and managing gaming achievements across Xbox and Steam."
-draft: true
+date: 2026-07-20T13:20:38-04:00
+draft: false
 ---
 
 [Overachiever](https://overachiever.io)

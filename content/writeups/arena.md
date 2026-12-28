@@ -1,7 +1,8 @@
 ---
 title: "arena: A Memory Allocator"
 description: "A C99 arena memory manager that provides a high-performance alternative to general-purpose heap allocation."
-draft: true
+date: 2026-07-20T13:20:38-04:00
+draft: false
 ---
 
 [arena](https://github.com/bmoneill/arena) is a C99 arena memory manager that

@@ -1,7 +1,8 @@
 ---
 title: "bfx: A Tape-Based Esolang Interpreter, Compiler, and REPL"
 description: "A writeup on bfx, an interpreter, compiler, and REPL for tape-based esolangs"
-draft: true
+date: 2026-07-20T13:20:38-04:00
+draft: false
 ---
 
 [bfx](https://github.com/bmoneill/bfx) is a toolkit for Brainfuck-like languages

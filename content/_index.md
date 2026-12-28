@@ -15,15 +15,6 @@ I specialize in backend development and systems administration for Unix-like
 systems, using C, Python, Go, and Bash. I also have some small game development
 and web development projects under my belt.
 
-## Articles
-
-- **[How To Filter Emails Using Notmuch's Virtual Mailboxes](articles/notmuch-neomutt/)**
-
-- **[The Unbeatable Effectiveness of Sed and Grep](articles/sed-grep/)**
-- **[How To Create a Remote SSH Gateway to a Local OpenBSD Server](articles/sshgateway-openbsd/)**
-- **[How To Create Custom Github README Badges Using GitHub Actions](articles/custom-github-actions-badges/)**
-- **[How To Fix Arch Linux After Windows Breaks It](articles/fix-arch-boot/)**
-
 ## Featured Projects
 
 See [Apps](apps) for more projects hosted here, and my

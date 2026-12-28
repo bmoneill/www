@@ -1,7 +1,8 @@
 ---
 title: "enigma: A library for simulating and cracking the Enigma machine"
 description: "A writeup on enigma, a library for simulating and cracking the Enigma machine"
-draft: true
+date: 2026-07-20T13:20:38-04:00
+draft: false
 ---
 
 [enigma](https://github.com/bmoneill/enigma) is a C99 library for simulating and

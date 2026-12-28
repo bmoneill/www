@@ -1,7 +1,8 @@
 ---
 title: "libc8: A library for assembling, disassembling, and interpreting CHIP-8 and SCHIP code"
 description: "A writeup on libc8, a library for assembling, disassembling, and interpreting CHIP-8 and SCHIP code"
-draft: true
+date: 2026-07-20T13:20:38-04:00
+draft: false
 ---
 
 [libc8](https://github.com/bmoneill/libc8) is a C99 library and toolkit for
