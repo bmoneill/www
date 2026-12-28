@@ -2,11 +2,12 @@
 title: "Projects"
 description: "Software projects by Ben O'Neill."
 draft: false
+layout: "landing"
+intro: |-
+  See [Apps](/apps) for more projects hosted here, and my
+  [GitHub page](https://github.com/bmoneill) for small, older, or unfinished
+  projects not listed here.
 ---
-
-See [Apps](/apps) for more projects hosted here, and my
-[GitHub page](https://github.com/bmoneill) for small, older, or unfinished
-projects not listed here.
 
 ## Web Development
 

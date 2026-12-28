@@ -1,18 +1,26 @@
 {{ partial "header.html" . }}
 
-<h1>{{ .Title | markdownify }}</h1>
+<main class="home">
+  <header class="hero">
+    <h1>{{ .Title | markdownify }}</h1>
+    {{ with .Params.intro }}<div class="hero-intro">{{ . | $.Page.RenderString (dict "display" "block") }}</div>{{ end }}
+  </header>
 
-{{ .Content }}
+  {{ .Content }}
 
-{{ with where .Pages "Section" "!=" "" }}
-<ul class="article-list">
-  {{ range . }}
-  <li>
-    <a href="{{ .RelPermalink }}">{{ .Title | markdownify }}</a>
-    <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2006-01-02" }}</time>
-  </li>
+  {{/* The articles index also lists writeups, as the home page does. */}}
+  {{ $pages := .Pages }}
+  {{ if eq .Section "articles" }}{{ $pages = .Site.RegularPages }}{{ end }}
+  {{ with where $pages "Section" "!=" "" }}
+  <ul class="article-list">
+    {{ range . }}
+    <li>
+      <a href="{{ .RelPermalink }}">{{ .Title | markdownify }}</a>
+      <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2006-01-02" }}</time>
+    </li>
+    {{ end }}
+  </ul>
   {{ end }}
-</ul>
-{{ end }}
+</main>
 
 {{ partial "footer.html" . }}

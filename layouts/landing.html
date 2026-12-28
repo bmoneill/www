@@ -1,0 +1,12 @@
+{{ partial "header.html" . }}
+
+<main class="home landing">
+  <header class="hero">
+    <h1>{{ .Title | markdownify }}</h1>
+    {{ with .Params.intro }}<div class="hero-intro">{{ . | $.Page.RenderString (dict "display" "block") }}</div>{{ end }}
+  </header>
+
+  {{ .Content }}
+</main>
+
+{{ partial "footer.html" . }}

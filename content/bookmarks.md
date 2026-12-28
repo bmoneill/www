@@ -1,6 +1,9 @@
 ---
 title: "Links"
 draft: false
+layout: "landing"
+intro: |-
+  Sites, tools and references I find useful.
 ---
 
 ## Personal

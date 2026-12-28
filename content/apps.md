@@ -2,10 +2,11 @@
 title: "Apps"
 description: "Web applications hosted here."
 draft: false
+layout: "landing"
+intro: |-
+  A collection of small web apps and tools I've built, hosted directly on this
+  site.
 ---
-
-A collection of small web apps and tools I've built, hosted directly on this
-site.
 
 ## Investment Calculators
 
