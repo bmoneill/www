@@ -271,6 +271,37 @@ tr:nth-child(even) {
     text-decoration: underline;
 }
 
+/* article list */
+.article-list {
+    list-style: none;
+    padding: 0;
+    margin: 1.25em 0 2em;
+}
+.article-list li {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 1em;
+    padding: 0.7em 0;
+    border-bottom: 1px solid var(--border-soft);
+}
+.article-list li:last-child {
+    border-bottom: none;
+}
+.article-list a {
+    text-decoration: none;
+}
+.article-list a:hover,
+.article-list a:focus {
+    text-decoration: underline;
+}
+.article-list time {
+    flex: none;
+    font-size: 0.85em;
+    font-variant-numeric: tabular-nums;
+    color: var(--text-dim);
+}
+
 /* mobile */
 @media (max-width: 600px) {
     body {
