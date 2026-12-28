@@ -24,6 +24,8 @@ tabWidth = 4
 
 [params]
 description = "A backend-focused developer in the Boston area."
+github = "https://github.com/bmoneill"
+linkedin = "https://www.linkedin.com/in/benmoneill"
 
 [menu]
   [[menu.main]]

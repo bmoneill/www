@@ -1,0 +1,55 @@
+{{ partial "header.html" . }}
+
+<main class="home">
+  <header class="hero">
+    <h1>{{ .Params.greeting }}</h1>
+    <div class="hero-intro">{{ .Content }}</div>
+    <ul class="chips">
+      {{ range .Params.skills }}<li>{{ . }}</li>{{ end }}
+    </ul>
+    <div class="hero-actions">
+      <a class="button button-primary" href="{{ "projects/" | relURL }}">View projects</a>
+      <a class="button" href="{{ "articles/" | relURL }}">Read articles</a>
+    </div>
+  </header>
+
+  <section>
+    <div class="section-head">
+      <h2>Featured Projects</h2>
+      <a href="{{ "projects/" | relURL }}">All projects →</a>
+    </div>
+    <div class="featured">
+      {{ range .Params.featured }}
+      <article class="feature">
+        <h3><a href="{{ .url }}">{{ .name }}</a></h3>
+        <p>{{ .description }}</p>
+        <div class="feature-foot">
+          <ul class="chips">{{ range .tags }}<li>{{ . }}</li>{{ end }}</ul>
+          <div class="feature-links">
+            {{ with .demo }}<a href="{{ . }}">Web demo</a>{{ end }}
+            {{ with .writeup }}<a href="{{ . }}">Writeup</a>{{ end }}
+            {{ with .source }}<a href="{{ . }}">Source</a>{{ end }}
+          </div>
+        </div>
+      </article>
+      {{ end }}
+    </div>
+  </section>
+
+  <section>
+    <div class="section-head">
+      <h2>Recent Articles</h2>
+      <a href="{{ "articles/" | relURL }}">All articles →</a>
+    </div>
+    <ul class="article-list">
+      {{ range first 5 (where .Site.RegularPages "Section" "!=" "") }}
+      <li>
+        <a href="{{ .RelPermalink }}">{{ .Title | markdownify }}</a>
+        <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2006-01-02" }}</time>
+      </li>
+      {{ end }}
+    </ul>
+  </section>
+</main>
+
+{{ partial "footer.html" . }}
