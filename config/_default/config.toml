@@ -32,6 +32,11 @@ description = "A backend-focused developer in the Boston area."
     url = "/"
     weight = 10
   [[menu.main]]
+    identifier = "projects"
+    name = "Projects"
+    url = "/projects"
+    weight = 20
+  [[menu.main]]
     identifier = "apps"
     name = "Apps"
     url = "/apps"

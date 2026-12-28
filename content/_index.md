@@ -17,115 +17,49 @@ and web development projects under my belt.
 
 ## Featured Projects
 
-See [Apps](apps) for more projects hosted here, and my
-[GitHub page](https://github.com/bmoneill) for small, older, or unfinished
-projects not listed here.
+### [OverAchiever](https://overachiever.io)
 
-### Web Development
+A web application for tracking achievements across Xbox, Steam and PlayStation.
+It brings your libraries into one profile with completion statistics,
+user-contributed guides for locked achievements, and easy sharing. Built with
+Flask on top of the Steam, OpenXBL and PSNAWP APIs.
 
-{{< projects >}}
-{{< project name="enigma" url="/apps/enigma" icon="/icons/web.svg" source="https://github.com/bmoneill/enigma" >}}
-A library for simulating and cracking the Enigma machine. [Web demo](/apps/enigma) · [Writeup](/writeups/enigma/)
-{{< /project >}}
-{{< project name="OverAchiever" url="https://overachiever.io" icon="/icons/web.svg" source="https://github.com/bmoneill/overachiever" >}}
-An achievement manager for Xbox and Steam. [Writeup](/writeups/overachiever/)
-{{< /project >}}
-{{< project name="venera" url="https://venera.sh" icon="/icons/web.svg" >}}
-A web application for planning stargazing and astrophotography sessions using
-real-time astronomical and weather data.
-{{< /project >}}
-{{< /projects >}}
+[Writeup](/writeups/overachiever/) · [Source](https://github.com/bmoneill/overachiever)
 
-### Systems Programming
+### [zandra](https://github.com/zandralinux/zandra)
 
-{{< projects >}}
-{{< project name="arena" url="https://github.com/bmoneill/arena" icon="/icons/systems.svg" >}}
-An Arena memory allocator. [Writeup](/writeups/arena/)
-{{< /project >}}
-{{< project name="scarlet" url="https://github.com/bmoneill/scarlet" icon="/icons/systems.svg" >}}
-A toolchain for building Linux+Busybox recovery OSes small enough to fit in a
-BIOS chip.
-{{< /project >}}
-{{< project name="swerve" url="https://github.com/bmoneill/swerve" icon="/icons/systems.svg" >}}
-An i386 kernel and C standard library.
-{{< /project >}}
-{{< project name="zandra" url="https://github.com/zandralinux/zandra" icon="/icons/systems.svg" >}}
-A source-based Linux distribution tailored for legacy hardware and
-containerized systems.
-{{< /project >}}
-{{< /projects >}}
+A minimal, source-based Linux distribution tailored for legacy hardware and
+containerized systems. Forked from morpheus linux and built on musl libc, it
+follows the UNIX philosophy and aims to be simple, small, and efficient. It is no
+longer under active development.
 
-### Compilers and Interpreters
+[Source](https://github.com/zandralinux/zandra)
 
-{{< projects >}}
-{{< project name="bfx" url="https://github.com/bmoneill/bfx" icon="/icons/compiler.svg" >}}
-An interpreter, compiler, and REPL for brainfuck and some of its derivatives.
-[Writeup](/writeups/bfx/)
-{{< /project >}}
-{{< project name="libc8" url="https://github.com/bmoneill/libc8" icon="/icons/compiler.svg" >}}
-A library and toolset for assembling, disassembling, and interpreting CHIP-8
-and SCHIP code. [Writeup](/writeups/libc8/)
-{{< /project >}}
-{{< project name="md2roff" url="https://github.com/bmoneill/md2roff" icon="/icons/compiler.svg" >}}
-A markdown to roff (ms or manpage) compiler.
-{{< /project >}}
-{{< /projects >}}
+### [enigma](/apps/enigma)
 
-### Developer Tools, Utilities, Middleware, etc.
+A C99 library for simulating and cracking the World War II Enigma machine. It
+models rotors, reflectors, ring settings, plugboard wiring and the
+double-stepping anomaly, and includes n-gram, index-of-coincidence and
+dictionary attacks for recovering settings. It also compiles to WebAssembly.
 
-{{< projects >}}
-{{< project name="dwmtemplate" url="https://github.com/bmoneill/dwmtemplate" icon="/icons/tool.svg" >}}
-A macro system for Linux window managers.
-{{< /project >}}
-{{< project name="eulachon" url="https://github.com/bmoneill/eulachon" icon="/icons/tool.svg" >}}
-A universal, AI-powered git changelog generator.
-{{< /project >}}
-{{< project name="habit" url="https://github.com/bmoneill/habit" icon="/icons/tool.svg" >}}
-A Bash script that prompts you before running specific command patterns.
-{{< /project >}}
-{{< project name="linkcheck" url="https://github.com/bmoneill/linkcheck" icon="/icons/tool.svg" >}}
-A tool for checking for broken links in websites.
-{{< /project >}}
-{{< project name="mbta2rss" url="https://github.com/bmoneill/mbta2rss" icon="/icons/tool.svg" >}}
-An unofficial program that converts alert feeds and schedules for public
-transit in Greater Boston to RSS/HTML.
-{{< /project >}}
-{{< project name="swfactory" url="https://github.com/bmoneill/swfactory" icon="/icons/tool.svg" >}}
-A self-improving, Git-based software factory that tailors itself to your
-project.
-{{< /project >}}
-{{< project name="teal" url="https://github.com/bmoneill/teal" icon="/icons/tool.svg" >}}
-A static site generator in POSIX sh.
-{{< /project >}}
-{{< project name="tbs" url="https://github.com/bmoneill/tbs" icon="/icons/tool.svg" >}}
-A blog generator in POSIX sh, built on teal.
-{{< /project >}}
-{{< /projects >}}
+[Web demo](/apps/enigma) · [Writeup](/writeups/enigma/) · [Source](https://github.com/bmoneill/enigma)
 
-### CLI/TUI Applications
+### [libc8](https://github.com/bmoneill/libc8)
 
-{{< projects >}}
-{{< project name="sreader" url="https://github.com/bmoneill/sreader" icon="/icons/cli.svg" >}}
-A TUI RSS/Atom feed reader.
-{{< /project >}}
-{{< project name="task" url="https://github.com/bmoneill/task" icon="/icons/cli.svg" >}}
-A Git-based task manager.
-{{< /project >}}
-{{< project name="typetest" url="https://github.com/bmoneill/typetest" icon="/icons/cli.svg" source="https://github.com/bmoneill/venera" >}}
-A typing speed tester.
-{{< /project >}}
-{{< project name="votervis" url="https://github.com/bmoneill/votervis" icon="/icons/cli.svg" >}}
-A tool for visualizing common voting systems.
-{{< /project >}}
-{{< /projects >}}
+A C99 library and toolkit for CHIP-8 and Super CHIP-8 programs, with an emulator
+and built-in debugger, an assembler, and a disassembler. The core emulation logic
+is kept separate from rendering and input, which use SDL2, so it can be embedded
+in other applications.
 
-### Game Development
+[Writeup](/writeups/libc8/) · [Source](https://github.com/bmoneill/libc8)
 
-{{< projects >}}
-{{< project name="pygame-mp" url="https://github.com/pygame-mp/pygame-mp" icon="/icons/game.svg" >}}
-A framework for multiplayer game development based on Pygame.
-{{< /project >}}
-{{< project name="raycast" url="https://github.com/bmoneill/raycast" icon="/icons/game.svg" >}}
-A Wolfenstein-3D style raycasting library.
-{{< /project >}}
-{{< /projects >}}
+### [swfactory](https://github.com/bmoneill/swfactory)
+
+A proof-of-concept for a self-improving, Git-based software factory that tailors
+itself to your project. Agents do most of the work, from implementation to
+review, while humans accept issues and approve merges. You can ask the factory to
+add features to itself, which it implements, tests and deploys.
+
+[Source](https://github.com/bmoneill/swfactory)
+
+See [all projects](/projects/) for the full list.
