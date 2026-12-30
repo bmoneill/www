@@ -15,7 +15,7 @@
     --border-soft: #2a292e;
     --text: #ececee;
     --text-muted: #a8a7ae;
-    --text-dim: #79787f;
+    --text-dim: #94939b;
     --accent: #8ab4f8;
     --radius: 10px;
     --max-width: 860px;
@@ -160,6 +160,36 @@ code {
 pre code {
     background: none;
     padding: 0;
+}
+
+/* syntax highlighting: highlight.css is generated, so overrides live here.
+   The Monokai colors replaced below fail WCAG AA contrast. */
+.chroma {
+    background-color: var(--surface);
+}
+.chroma .c,
+.chroma .ch,
+.chroma .cm,
+.chroma .c1,
+.chroma .cs,
+.chroma .cp,
+.chroma .cpf,
+.chroma .gu {
+    color: #a09d8c;
+}
+.chroma .kn,
+.chroma .nt,
+.chroma .o,
+.chroma .ow,
+.chroma .gd {
+    color: #ff6196;
+}
+.chroma .ln,
+.chroma .lnt {
+    color: var(--text-dim);
+}
+.chroma .err {
+    color: #ff8fab;
 }
 
 /* misc elements */
