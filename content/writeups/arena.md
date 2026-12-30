@@ -21,9 +21,8 @@ functionality, designing an allocator that could be tuned for either maximum
 performance or greater flexibility. Bump allocators, while useful for their speed,
 have a narrow range of use cases, whereas this allocator is designed to support
 a wider variety of workloads, including those that require block reuse, tagging,
-and reallocation. See [u225](https://github.com/bmoneill/u225), a video game that
-uses Arena for game state management, for an example of a real-world application
-that matches Arena's use case.
+and reallocation. u225, a video game that uses Arena for game state management,
+is an example of a real-world application that matches Arena's use case.
 
 ## Technical Highlights
 
