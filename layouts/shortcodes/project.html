@@ -4,7 +4,8 @@
 {{ $source := .Get "source" }}
 <div class="project">
   <div class="project-icon">
-    <img src="{{ $icon | relURL }}" alt="" width="28" height="28" loading="lazy">
+    {{/* Inlined so the icon's currentColor follows the page; an <img> draws it black. */}}
+    {{ readFile (printf "static%s" $icon) | safeHTML }}
   </div>
   <div class="project-body">
     <h3 class="project-title"><a href="{{ $url }}">{{ $name }}</a></h3>
