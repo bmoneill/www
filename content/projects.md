@@ -99,7 +99,7 @@ A TUI RSS/Atom feed reader.
 {{< project name="task" url="https://github.com/bmoneill/task" icon="/icons/cli.svg" >}}
 A Git-based task manager.
 {{< /project >}}
-{{< project name="typetest" url="https://github.com/bmoneill/typetest" icon="/icons/cli.svg" source="https://github.com/bmoneill/venera" >}}
+{{< project name="typetest" url="https://github.com/bmoneill/typetest" icon="/icons/cli.svg" >}}
 A typing speed tester.
 {{< /project >}}
 {{< project name="votervis" url="https://github.com/bmoneill/votervis" icon="/icons/cli.svg" >}}

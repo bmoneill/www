@@ -239,7 +239,7 @@ tr:nth-child(even) {
     border: 1px solid var(--border-soft);
     color: var(--text-muted);
 }
-.project-icon img {
+.project-icon svg {
     width: 1.35em;
     height: 1.35em;
 }
